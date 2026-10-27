@@ -193,3 +193,11 @@
   description: "Mortgage refinancing calculator that simulates investing the monthly payment difference. Built with Streamlit."
   github: https://github.com/flaiming/mortgage-refinance-calculator
   url: https://hypo.vojtechoram.cz/
+
+- year: 2026
+  type: project
+  title: "Bastlířská dílna"
+  description: "After-school maker club for kids in grades 3–5. Every week we build something from cardboard, skewers, spaghetti and rubber bands, then figure out why it rolls, holds or falls down. Each lesson gets a public step-by-step guide with schematics and 3D-printable parts."
+  url: https://bastleni.oram.cz
+  github: https://github.com/flaiming/bastlirska-dilna
+  image: /img/projects/bastlirska-dilna.jpg
