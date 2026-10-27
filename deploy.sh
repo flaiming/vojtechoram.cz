@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-VPS="$(whoami)@oram.cz"
+VPS="flaim@oram.cz"
 REMOTE_DIR="/www/vojtechoram-new"
 
 echo "Deploying vojtechoram.cz..."
