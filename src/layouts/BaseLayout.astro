@@ -8,10 +8,13 @@ interface Props {
   lang?: string;
   /** Full <title>, used as is instead of "{title} — Vojtěch Oram" */
   fullTitle?: string;
+  ogType?: 'website' | 'article';
 }
 
-const { title, description = 'Vojtěch Oram — programmer, maker, dragon enthusiast.', activeNav, lang = 'en', fullTitle } = Astro.props;
+const { title, description = 'Vojtěch Oram — programmer, maker, dragon enthusiast.', activeNav, lang = 'en', fullTitle, ogType = 'website' } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://vojtechoram.cz');
+const ogTitle = fullTitle ?? title;
+const ogImage = new URL('/og.jpg', canonicalURL);
 ---
 <!doctype html>
 <html lang={lang}>
@@ -23,6 +26,19 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://vojtecho
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <title>{fullTitle ?? `${title} — Vojtěch Oram`}</title>
+  <!-- Link previews (Facebook, LinkedIn, chat apps) -->
+  <meta property="og:type" content={ogType} />
+  <meta property="og:site_name" content="Vojtěch Oram" />
+  <meta property="og:locale" content={lang === 'cs' ? 'cs_CZ' : 'en_US'} />
+  <meta property="og:url" content={canonicalURL} />
+  <meta property="og:title" content={ogTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Vojtěch Oram, Senior Full Stack Engineer" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />

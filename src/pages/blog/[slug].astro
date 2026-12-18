@@ -17,7 +17,7 @@ function formatDate(d: Date) {
   return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 }
 ---
-<BaseLayout title={post.data.title} description={post.data.description} activeNav="blog" lang={post.data.lang}>
+<BaseLayout title={post.data.title} description={post.data.description} activeNav="blog" lang={post.data.lang} ogType="article">
   <div class="container">
     <div class="post-header">
       <div class="post-header__meta">
