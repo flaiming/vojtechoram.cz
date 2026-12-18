@@ -5,13 +5,14 @@ interface Props {
   title: string;
   description?: string;
   activeNav?: 'about' | 'blog';
+  lang?: string;
 }
 
-const { title, description = 'Vojtěch Oram — programmer, maker, dragon enthusiast.', activeNav } = Astro.props;
+const { title, description = 'Vojtěch Oram — programmer, maker, dragon enthusiast.', activeNav, lang = 'en' } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://vojtechoram.cz');
 ---
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -41,7 +42,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://vojtecho
       <a href="/" class="site-nav__brand">vojtechoram<span>.cz</span></a>
       <ul class="site-nav__links">
         <li><a href="/" {...activeNav === 'about' ? {'data-active': ''} : {}}>about</a></li>
-        <li><a href="/blog" {...activeNav === 'blog' ? {'data-active': ''} : {}}>blog</a></li>
+        <li><a href="/blog/" {...activeNav === 'blog' ? {'data-active': ''} : {}}>blog</a></li>
       </ul>
       <span class="site-nav__spacer"></span>
       <button

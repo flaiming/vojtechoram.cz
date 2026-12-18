@@ -24,7 +24,7 @@ function formatDate(d: Date) {
         <div class="post-item">
           <span class="post-item__date">{formatDate(post.data.date)}</span>
           <div>
-            <a class="post-item__title" href={`/blog/${post.data.slug ?? post.slug}`}>
+            <a class="post-item__title" href={`/blog/${post.data.slug ?? post.slug}/`}>
               {post.data.title}
               {post.data.lang === 'cs' && <span class="post-item__lang">cs</span>}
             </a>

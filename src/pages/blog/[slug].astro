@@ -17,7 +17,7 @@ function formatDate(d: Date) {
   return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 }
 ---
-<BaseLayout title={post.data.title} description={post.data.description} activeNav="blog">
+<BaseLayout title={post.data.title} description={post.data.description} activeNav="blog" lang={post.data.lang}>
   <div class="container">
     <div class="post-header">
       <div class="post-header__meta">
@@ -39,7 +39,7 @@ function formatDate(d: Date) {
     </article>
 
     <p style="margin-top:3rem;font-size:.875rem;border-top:1px solid var(--border);padding-top:1.5rem;">
-      <a href="/blog">← All posts</a>
+      <a href="/blog/">← All posts</a>
     </p>
   </div>
 </BaseLayout>
