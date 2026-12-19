@@ -16,6 +16,11 @@ npm run build
 npm run preview
 ```
 
+## Deployment
+
+`./deploy.sh` (from the Mac) deploys a clean tree that matches `origin/main`: the server pulls from GitHub, runs `npm ci`
+and `npm run build`, then the script checks that the site responds. nginx config (`nginx/`) is not deployed by it.
+
 ## Nápady na další úpravy
 
 - [ ] Předělat osobní web a inspirovat se například na https://adam.porybny.cz/.
