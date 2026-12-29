@@ -39,6 +39,7 @@
   start: "2011"
   end: "2013"
   url: https://dk.upce.cz/entities/publication/330bb6cc-6c53-4350-8e80-9f1a1aa3a592
+  logo: /img/logos/university-of-pardubice.png
 
 - year: 2011
   type: career
@@ -61,12 +62,14 @@
   title: "Bronies.cz — founded"
   description: "Founded and launched Bronies.cz, a community website for Czech fans of My Little Pony: Friendship is Magic."
   url: http://bronies.cz
+  image: /img/projects/bronies-cz.jpg
 
 - year: 2013
   type: project
   title: "vojtechoram.cz — launched"
   description: "Launched personal website and blog. Domain registered March 2012, site went live in 2013."
   url: https://vojtechoram.cz
+  image: /img/projects/vojtechoram-old.jpg
 
 - year: 2013
   type: career
@@ -75,12 +78,14 @@
   description: "Maintained and developed Seznam.cz services in Python. Worked with Linux (Debian), Nginx, Flask, MySQL, Cassandra, Swift, MongoDB, Elasticsearch, Logstash, Kibana."
   start: "Jul 2013"
   end: "Sep 2015"
+  logo: /img/logos/seznam-cz.svg
 
 - year: 2013
   type: project
   title: "RoCAPTCHA"
   description: "Released RoCAPTCHA — a CAPTCHA using random images of cats vs dogs. Published as a Django form widget, PHP library, and MyBB forum plugin."
   github: https://github.com/flaiming/django-rocaptcha
+  image: /img/projects/rocaptcha.jpg
 
 - year: 2014
   type: education
@@ -101,6 +106,7 @@
   description: "Worked on Product Pages — the backend portal for managing Red Hat product information. Added features, maintenance, and testing (unit tests, integration tests, Selenium)."
   start: "Oct 2015"
   end: "May 2017"
+  logo: /img/logos/red-hat.svg
 
 - year: 2014
   type: project
@@ -117,24 +123,28 @@
   start: "Jun 2017"
   end: "Present"
   url: https://leadspicker.com
+  image: /img/projects/leadspicker.jpg
 
 - year: 2018
   type: project
   title: "TechFurMeet — MicroPython talk"
   description: "Presented MicroPython on ESP8266 microcontrollers at TechFurMeet."
   github: https://github.com/flaiming/techfurmeet-micropython
+  image: /img/projects/techfurmeet.png
 
 - year: 2016
   type: project
   title: "Dragon Calendar — e-shop"
   description: "Collaboration with Dragarta: her idea and design, Vojtěch's implementation. An e-shop presenting and selling annual dragon art calendars featuring artwork from Draci.info community artists. The project is no longer active — Dragarta now runs her own calendar independently."
   url: https://kalendar.draci.info
+  image: /img/projects/dragon-calendar.jpg
 
 - year: 2020
   type: project
   title: "Draci.info → Flarum migration"
   description: "Migrated the original custom PHP Draci.info platform to Flarum, a modern open-source forum. The community continues at draci.info."
   url: https://draci.info
+  image: /img/projects/draci-info-flarum.jpg
 
 - year: 2021
   type: project
@@ -142,26 +152,16 @@
   description: "No-registration wishlist sharing app. Create a wish list, share the link — friends can mark wishes as reserved to avoid duplicate gifts. Live at sdilejprani.cz."
   url: https://sdilejprani.cz
   github: https://github.com/flaiming/simple-wishlist
+  image: /img/projects/sdilejprani.jpg
 
 - year: 2021
   type: project
   title: "bookfinder"
   description: "App to find a book by taking a photo of its cover, using computer vision."
   github: https://github.com/flaiming/bookfinder
+  image: /img/projects/bookfinder.jpg
 
 - year: 2024
-  type: project
-  title: "Engeto Hackathon"
-  description: "Team HackHounds — built the 'smartest mortgage calculator ever' at the Engeto hackathon."
-  github: https://github.com/flaiming/EngetoHackathon
-
-- year: 2024
-  type: event
-  title: "Maker Faire Olomouc 2024"
-  description: "Presented Connect-a-Beam at Maker Faire Olomouc — an open-source 3D printed construction set."
-  url: https://makerfaire.cz/projekt/connect-a-beam/
-
-- year: 2025
   type: project
   title: "Connect-a-Beam"
   description: "Open-source 3D printed construction set. Large parts that snap together without screws, printable without supports, with gear support for mechanical builds. Developed for his kids."
@@ -169,11 +169,33 @@
   url: https://www.printables.com/model/842886-connect-a-beam-construction-set
   image: /img/projects/connect-a-beam.png
 
+- year: 2024
+  type: event
+  title: "Maker Faire Brno 2024"
+  description: "Exhibited Connect-a-Beam at Maker Faire Brno in October: a crane, a scissor lift and boxes full of beams, pins and gears for visitors to play with."
+  url: https://connectabeam.com/en/story
+  image: /img/projects/maker-faire-brno-2024.jpg
+
+- year: 2024
+  type: event
+  title: "Maker Faire Olomouc 2024"
+  description: "Presented Connect-a-Beam at Maker Faire Olomouc in November, as part of Olomouc Design Days."
+  url: https://makerfaire.cz/projekt/connect-a-beam/
+
+- year: 2024
+  type: project
+  title: "Engeto Hackathon"
+  description: "Team HackHounds — built the 'smartest mortgage calculator ever' at the Engeto hackathon."
+  github: https://github.com/flaiming/EngetoHackathon
+  url: https://hypo.vojtechoram.cz/
+  image: /img/projects/engeto-hackathon.png
+
 - year: 2025
   type: event
-  title: "Maker Faire Yearbook 2025"
-  description: "Connect-a-Beam featured in the official Maker Faire Yearbook 2025, presented at Maker Faire Olomouc."
+  title: "Maker Faire Olomouc 2025"
+  description: "Back at Maker Faire Olomouc in November with Connect-a-Beam, including a crane with a working winch and a motorised car. The set also got a page in the international Maker Faire Yearbook."
   url: https://makerfaire.com/yearbook/projects/connect-a-beam-2025/
+  image: /img/projects/maker-faire-2025.jpg
 
 - year: 2025
   type: project
@@ -182,17 +204,25 @@
   github: https://github.com/flaiming/n8n-nodes-leadspicker-post-reactors
 
 - year: 2026
+  type: event
+  title: "NePyvo — AI programming basics"
+  description: "Talk at NePyvo, an informal Python meetup, in April: what to know before you dive into AI programming — AGENTS.md, skills, MCP and agentic programming. In Czech."
+  url: https://nepyvo.cz/speakers/vojtch-oram
+
+- year: 2026
   type: project
   title: "automatic-coop-door"
   description: "Automatic chicken coop door controller built with C++ and Arduino."
   github: https://github.com/flaiming/automatic-coop-door
+  image: /img/projects/automatic-coop-door.jpg
 
 - year: 2026
   type: project
   title: "Mortgage Refinance Calculator"
-  description: "Mortgage refinancing calculator that simulates investing the monthly payment difference. Built with Streamlit."
+  description: "Helps you decide what to do when your mortgage fixation ends: keep the original term, or extend it and invest the difference in monthly payments. Grew out of our winning Engeto hackathon prototype, since rewritten from Streamlit to Vue and FastAPI."
   github: https://github.com/flaiming/mortgage-refinance-calculator
   url: https://hypo.vojtechoram.cz/
+  image: /img/projects/mortgage-calculator.png
 
 - year: 2026
   type: project
@@ -201,6 +231,14 @@
   url: https://bastleni.oram.cz
   github: https://github.com/flaiming/bastlirska-dilna
   image: /img/projects/bastlirska-dilna.jpg
+
+- year: 2026
+  type: event
+  title: "NePyvo — how many of us will be needed?"
+  description: "Talk at NePyvo in December about programmers, AI and four possible futures. Based on more than a hundred sources, from Czech labour statistics to US data from the time when horses vanished from the streets. In Czech."
+  url: https://nepyvo.cz/speakers/vojtch-oram
+  slides: /slides/kolik-nas-bude-potreba.pdf
+  image: /img/projects/nepyvo-kolik-nas-bude-potreba.png
 
 - year: 2026
   type: project

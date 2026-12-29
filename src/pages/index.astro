@@ -20,7 +20,9 @@ interface TimelineEntry {
   end?: string;
   url?: string;
   github?: string;
+  slides?: string;
   image?: string;
+  logo?: string;
 }
 
 const timeline = (yamlLoad(timelineRaw) as TimelineEntry[]).reverse();
@@ -125,7 +127,7 @@ const typeLabel: Record<string, string> = {
         <details class="interest">
           <summary class="interest__title"><span aria-hidden="true">🖨️</span> 3D Printing</summary>
           <p>I design models in <strong>OpenSCAD</strong> and publish them on Thingiverse and Printables. My most developed project is <a href="https://www.printables.com/model/842886-connect-a-beam-construction-set" target="_blank" rel="noopener">Connect-a-Beam</a> — an open-source construction set of large snap-together parts that print without supports and include gear mechanisms for mechanical builds. I originally developed it for my kids as an alternative to Lego (parts too small) and Duplo (no mechanical parts).</p>
-          <p>Presented at <strong>Maker Faire Olomouc</strong> in 2024 and 2025, featured in the Maker Faire Yearbook 2025.</p>
+          <p>Presented at <strong>Maker Faire Brno</strong> in 2024 and <strong>Maker Faire Olomouc</strong> in 2024 and 2025, featured in the Maker Faire Yearbook 2025.</p>
         </details>
 
         <details class="interest">
@@ -163,6 +165,14 @@ const typeLabel: Record<string, string> = {
             <div class="timeline-dot"></div>
             <div class="timeline-card">
               <div class="timeline-card__arrow"></div>
+              {item.entry!.logo && (
+                <div class="timeline-entry__logo">
+                  <img src={item.entry!.logo} alt={`${item.entry!.company ?? item.entry!.title.split(' — ')[0]} logo`} loading="lazy" />
+                </div>
+              )}
+              {item.entry!.image && (
+                <img class="timeline-entry__image" src={item.entry!.image} alt={item.entry!.title} loading="lazy" />
+              )}
               <div class="timeline-entry__title">{item.entry!.title}</div>
               <div class="timeline-entry__subtitle">
                 <span class="timeline-entry__meta">
@@ -174,7 +184,7 @@ const typeLabel: Record<string, string> = {
                 )}
               </div>
               <div class="timeline-entry__desc">{item.entry!.description}</div>
-              {(item.entry!.url || item.entry!.github) && (
+              {(item.entry!.url || item.entry!.github || item.entry!.slides) && (
                 <div class="timeline-entry__links">
                   {item.entry!.url && (
                     <a class="timeline-entry__link" href={item.entry!.url} target="_blank" rel="noopener">
@@ -186,10 +196,12 @@ const typeLabel: Record<string, string> = {
                       ↗ github
                     </a>
                   )}
+                  {item.entry!.slides && (
+                    <a class="timeline-entry__link" href={item.entry!.slides} target="_blank" rel="noopener">
+                      ↓ slides (PDF)
+                    </a>
+                  )}
                 </div>
-              )}
-              {item.entry!.image && (
-                <img class="timeline-entry__image" src={item.entry!.image} alt={item.entry!.title} loading="lazy" />
               )}
             </div>
           </div>
