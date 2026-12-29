@@ -177,12 +177,6 @@
   image: /img/projects/maker-faire-brno-2024.jpg
 
 - year: 2024
-  type: event
-  title: "Maker Faire Olomouc 2024"
-  description: "Presented Connect-a-Beam at Maker Faire Olomouc in November, as part of Olomouc Design Days."
-  url: https://makerfaire.cz/projekt/connect-a-beam/
-
-- year: 2024
   type: project
   title: "Engeto Hackathon"
   description: "Team HackHounds — built the 'smartest mortgage calculator ever' at the Engeto hackathon."
@@ -193,7 +187,7 @@
 - year: 2025
   type: event
   title: "Maker Faire Olomouc 2025"
-  description: "Back at Maker Faire Olomouc in November with Connect-a-Beam, including a crane with a working winch and a motorised car. The set also got a page in the international Maker Faire Yearbook."
+  description: "Exhibited Connect-a-Beam at Maker Faire Olomouc in November, including a crane with a working winch and a motorised car. The set also got a page in the international Maker Faire Yearbook."
   url: https://makerfaire.com/yearbook/projects/connect-a-beam-2025/
   image: /img/projects/maker-faire-2025.jpg
 
