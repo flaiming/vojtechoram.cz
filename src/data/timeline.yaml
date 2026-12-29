@@ -201,3 +201,10 @@
   url: https://bastleni.oram.cz
   github: https://github.com/flaiming/bastlirska-dilna
   image: /img/projects/bastlirska-dilna.jpg
+
+- year: 2026
+  type: project
+  title: "connectabeam.com — launched"
+  description: "A website for Connect-a-Beam, my open-source 3D printed construction set, in Czech and English. Interactive 3D guides walk you through each build step by step, from a car to a crane or a Ferris wheel, with print-ready kits to download. A generator makes parts in custom sizes right in the browser."
+  url: https://connectabeam.com/en/
+  image: /img/projects/connectabeam-web.jpg
